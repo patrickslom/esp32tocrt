@@ -1,0 +1,18 @@
+# PlatformIO build artifacts & caches
+.pio/
+.vscode/
+.idea/
+
+# Precompiled & temporary files
+*.o
+*.elf
+*.bin
+*.map
+*.pyc
+__pycache__/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~
