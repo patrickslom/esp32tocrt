@@ -1,5 +1,9 @@
 # esp32tocrt — 1986 Broadcast Test Card ("HELLO CRT!") on VHF Channel 4
 
+[![Watch the Demo on YouTube](https://img.youtube.com/vi/xZnRXhZnhZE/maxresdefault.jpg)](https://www.youtube.com/watch?v=xZnRXhZnhZE)
+
+🎬 **Demo Video:** <https://www.youtube.com/watch?v=xZnRXhZnhZE>
+
 Broadcast a live 16-shade grayscale 1986 monochrome TV test card, ticking `ON AIR` clock, bouncing `"HELLO CRT!"` badge, and authentic +4.5 MHz FM sound straight from a classic **ESP32** (`ESP32-D0WD-V3`) to a vintage RF-only **CRT television** (built for a **1986 MultiTech MB-1200** 12" B&W CRT) using **only two short insulated jumper wires and zero extra parts**.
 
 *RF carrier synthesis adapted from [`itskevinb/rabbit-ears`](https://github.com/itskevinb/rabbit-ears) (MIT).*
