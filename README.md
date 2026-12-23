@@ -20,6 +20,10 @@ Many vintage portable CRT televisions use a **hot chassis** where mains AC can b
 
 ## Hardware & Wiring
 
+[View the ESP32 kit on Amazon](https://link.amazon/B0g3XJhkj) **(paid affiliate link)**
+
+As an Amazon Associate I earn from qualifying purchases.
+
 - **Board:** Classic 30-pin **ESP32-WROOM-32** (`ESP32-D0WD-V3`, dual-core 240 MHz with APLL — newer S2/S3/C3 variants do not have the 27 MHz APLL used here)
 - **Pin `D4` (GPIO 4):** Picture carrier (`I2S0` @ 27 Mbit/s APLL → 13.5 MHz pulse train → 5th harmonic at **67.50 MHz** = VHF Channel 4 video)
 - **Pin `D5` (GPIO 5):** Sound carrier (`I2S1` @ 27 Mbit/s APLL → 9.0 MHz pulse train → 8th harmonic at **72.00 MHz** = +4.50 MHz NTSC intercarrier FM audio)
